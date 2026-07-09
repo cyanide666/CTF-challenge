@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Search - Intern Notes Hard{% endblock %}
+{% block body %}
+<section class="card">
+  <h1>Search Public Notes</h1>
+  <form method="get">
+    <label>Keyword</label>
+    <input name="q" value="{{ q }}" placeholder="coffee">
+    <label>Sort</label>
+    <select name="sort">
+      <option value="title" {% if sort == 'title' %}selected{% endif %}>Title</option>
+      <option value="id" {% if sort == 'id' %}selected{% endif %}>Created order</option>
+    </select>
+    <button>Search</button>
+  </form>
+  {% if error %}
+    <p class="bad">Search failed.</p>
+  {% endif %}
+  {% if rows %}
+    <table>
+      <thead><tr><th>ID</th><th>Title</th><th>Teaser</th></tr></thead>
+      <tbody>
+      {% for row in rows %}
+        <tr><td>{{ row.id }}</td><td>{{ row.title }}</td><td>{{ row.teaser }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  {% else %}
+    <p class="muted">Try an empty search to see all public notes.</p>
+  {% endif %}
+</section>
+{% endblock %}

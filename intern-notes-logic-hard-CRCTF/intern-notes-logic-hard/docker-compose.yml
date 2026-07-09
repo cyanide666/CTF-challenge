@@ -1,0 +1,10 @@
+services:
+  intern-notes-hard:
+    build: .
+    ports:
+      - "5001:5000"
+    environment:
+      - FLAG=CRCTF{order_by_blind_sqli_to_forge_the_promotion_token}
+      - SECRET_KEY=change-this-secret-before-hosting
+      - INVITE_KEY=violet-alpaca-4815162342
+    restart: unless-stopped

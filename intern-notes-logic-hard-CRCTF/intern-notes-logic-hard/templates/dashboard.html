@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Dashboard - Intern Notes Hard{% endblock %}
+{% block body %}
+<section class="card">
+  <h1>Welcome, {{ user }}</h1>
+  <p>Your current role is <strong>{{ role }}</strong>.</p>
+  <p>The HR console uses signed promotion tokens. Intern tokens are valid, but not privileged.</p>
+  <div class="tokenbox">{{ token }}</div>
+  <p class="muted">Old internal note: report sorting was made flexible for managers, then quickly forgotten.</p>
+</section>
+{% endblock %}

@@ -1,0 +1,16 @@
+:root { font-family: system-ui, sans-serif; color: #14213d; background: #eef2f7; }
+body { margin: 0; }
+.wrap { max-width: 880px; margin: 40px auto; padding: 0 18px; }
+.nav { display: flex; gap: 12px; margin-bottom: 18px; }
+.nav a { color: #0b5ed7; text-decoration: none; font-weight: 700; }
+.card { background: white; border-radius: 18px; padding: 28px; box-shadow: 0 12px 35px rgba(20,33,61,.12); }
+label { display: block; margin: 14px 0 6px; font-weight: 700; }
+input, textarea, select { width: 100%; box-sizing: border-box; padding: 11px; border: 1px solid #cbd5e1; border-radius: 10px; font: inherit; }
+button { margin-top: 16px; padding: 11px 18px; border: 0; border-radius: 10px; background: #14213d; color: white; font-weight: 700; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 10px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+code, .tokenbox { background: #f1f5f9; border-radius: 8px; padding: 3px 6px; }
+.tokenbox { padding: 14px; word-break: break-all; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.muted { color: #64748b; }
+.good { color: #047857; font-weight: 800; }
+.bad, .flash { color: #b91c1c; font-weight: 800; }

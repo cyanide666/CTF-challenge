@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Promotion - Intern Notes Hard{% endblock %}
+{% block body %}
+<section class="card">
+  <h1>HR Promotion Console</h1>
+  <p>Paste a signed promotion token. Only admin-role tokens can approve promotion.</p>
+  <form method="post">
+    <label>Token</label>
+    <textarea name="token" rows="5" placeholder="base64url(json).signature">{{ token }}</textarea>
+    <button>Submit token</button>
+  </form>
+  {% if result %}
+    {% if result[0] %}
+      <p class="good">{{ result[1] }}</p>
+    {% else %}
+      <p class="bad">{{ result[1] }}</p>
+    {% endif %}
+  {% endif %}
+</section>
+{% endblock %}

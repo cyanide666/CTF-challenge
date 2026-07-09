@@ -1,0 +1,17 @@
+name: Intern Notes Hard
+author: CyberRookie
+category: Web
+difficulty: Medium
+value: 500
+description: |
+  The intern note portal no longer leaks SQL errors, and the admin password is random.
+  The HR promotion console only accepts signed promotion tokens.
+
+  Demo login: guest / guest
+flags:
+  - CRCTF{order_by_blind_sqli_to_forge_the_promotion_token}
+tags:
+  - web
+  - sqlite
+  - blind-sqli
+  - hmac
